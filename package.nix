@@ -69,6 +69,7 @@
           (lib.getLib systemd)
           libGL
           libnotify
+          libsecret
         ];
 
         installPhase = ''
