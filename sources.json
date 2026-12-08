@@ -8,9 +8,9 @@
   },
   "nightly": {
     "x86_64-linux": {
-      "version": "0.1.16-nightly.20261208.5901",
-      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5901/T3-Code-Nightly-x86_64.AppImage",
-      "hash": "sha256:95e082e467d5113a562d5797be247a3e7bf0b677f7b40acaf6a1a25c947f6f10"
+      "version": "0.1.16-nightly.20261208.5927",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5927/T3-Code-Nightly-x86_64.AppImage",
+      "hash": "sha256:1112f245a37acd7cd2e71a53cd6748242fb20419bf169ee59dc159869c001600"
     }
   }
 }
